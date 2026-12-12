@@ -174,7 +174,7 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:20px;lin
     var a = el('<a class="hl '+(isBest?'best':'worst')+'" href="'+v.url+'" target="_blank" rel="noopener">'+
       '<div class="tag">'+(isBest?'🔥 الأقوى':'💤 الأضعف')+'</div>'+
       '<div class="ttl">'+esc(v.title)+'</div>'+
-      '<div class="num">'+fmt(v.views)+'<small>مشاهدة</small></div></a>');
+      '<div class="num">'+fmt(v.views)+'<small>&nbsp;مشاهدة</small></div></a>');
     return a;
   }
 
