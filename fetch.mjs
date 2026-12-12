@@ -1,8 +1,12 @@
 // بيانات لوحة القناة — بيانات YouTube العامة فقط، بدون أي مفتاح API.
-// المصادر: صفحة "حول" العامة للقناة (المشتركون / إجمالي المشاهدات / عدد الفيديوهات)
-// وخلاصة RSS العامة للقناة (آخر الفيديوهات مع مشاهدات كل فيديو).
+// المصادر: صفحة "حول" العامة (المشتركون / إجمالي المشاهدات / عدد الفيديوهات)،
+// خلاصة RSS (أحدث 15 فيديو مع مشاهداتها وتاريخ نشرها)، تبويب Shorts وتبويب الفيديوهات
+// (باقي الفيديوهات مع مشاهداتها). البيانات بتتجمّع كلها في data.json.
+import { readFileSync, existsSync } from 'node:fs';
+
 const CHANNEL_ID = process.env.CHANNEL_ID || 'UCV0u1LzQxRpMlqhXL8bmb3w';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const HISTORY_MAX = 120;
 
 async function getText(url, tries = 3) {
   let lastErr;
@@ -22,10 +26,31 @@ async function getText(url, tries = 3) {
   throw lastErr;
 }
 
+// أكبر كائن JSON اسمه ytInitialData داخل الصفحة
 function initialData(html) {
-  const m = html.match(/(?:var\s+)?ytInitialData\s*=\s*(\{[\s\S]*?\});\s*<\/script>/);
-  if (!m) return null;
-  try { return JSON.parse(m[1]); } catch { return null; }
+  let idx = 0, best = null, bestLen = 0;
+  while ((idx = html.indexOf('ytInitialData', idx + 1)) >= 0) {
+    const start = html.indexOf('{', idx);
+    if (start < 0) continue;
+    let depth = 0, inStr = false, esc = false;
+    for (let p = start; p < html.length; p++) {
+      const c = html[p];
+      if (inStr) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') inStr = false; continue; }
+      if (c === '"') { inStr = true; continue; }
+      if (c === '{') depth++;
+      else if (c === '}') {
+        depth--;
+        if (depth === 0) {
+          const raw = html.slice(start, p + 1);
+          if (raw.length > bestLen) {
+            try { best = JSON.parse(raw); bestLen = raw.length; } catch { /* مش JSON صالح */ }
+          }
+          break;
+        }
+      }
+    }
+  }
+  return best;
 }
 
 function findAll(obj, key, out = []) {
@@ -37,11 +62,7 @@ function findAll(obj, key, out = []) {
   }
   return out;
 }
-
-function firstString(obj, key) {
-  const hits = findAll(obj, key).filter(v => typeof v === 'string' && v.trim());
-  return hits.length ? hits[0] : null;
-}
+const firstString = (obj, key) => (findAll(obj, key).filter(v => typeof v === 'string' && v.trim())[0]) || null;
 
 // "7,188 مشاهدة" -> 7188 | "1.2 ألف" -> 1200 | "3.4K" -> 3400
 function parseCount(text) {
@@ -55,11 +76,8 @@ function parseCount(text) {
   else if (/مليار|B/.test(t)) n *= 1e9;
   return Math.round(n);
 }
-
-function decodeXml(s) {
-  return String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'").replace(/&apos;/g, "'").replace(/&amp;/g, '&');
-}
+const decodeXml = s => String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+  .replace(/&#39;/g, "'").replace(/&apos;/g, "'").replace(/&amp;/g, '&');
 
 function videosFromRss(xml) {
   return xml.split('<entry>').slice(1).map(e => {
@@ -72,81 +90,131 @@ function videosFromRss(xml) {
   }).filter(Boolean);
 }
 
-// من تبويب الفيديوهات (احتياطي لو الخلاصة وقعت)
-function videosFromInitialData(data) {
+// شبكة Shorts: العنوان والمشاهدات في accessibilityText، والمعرّف في entityId
+function shortsFromPage(data) {
+  const out = [];
+  for (const s of findAll(data, 'shortsLockupViewModel')) {
+    const id = (String(s.entityId || '').match(/([\w-]{11})$/) || [])[1]
+      || (findAll(s, 'videoId').find(v => typeof v === 'string' && /^[\w-]{11}$/.test(v)));
+    const acc = s.accessibilityText || '';
+    const viewsText = (acc.match(/([\d.,]+\s*(?:ألف|الف|[KM]|مليون)?)\s*مشاهد/) || [])[1] || null;
+    let title = acc.replace(/,\s*[\d.,]+\s*(?:ألف|الف|[KM]|مليون)?\s*مشاهد.*$/, '').trim();
+    if (!id || !title) continue;
+    out.push({ id, title, views: parseCount(viewsText), published: null, kind: 'short' });
+  }
+  return out;
+}
+
+// تبويب الفيديوهات (الفيديوهات الطويلة)
+function videosFromPage(data) {
   const out = [];
   for (const l of findAll(data, 'lockupViewModel')) {
-    try {
-      const title = l?.metadata?.lockupMetadataViewModel?.title?.content;
-      let id = /^[\w-]{11}$/.test(l?.contentId || '') ? l.contentId : null;
-      if (!id) for (const u of findAll(l, 'url')) {
-        const m = typeof u === 'string' && u.match(/\/vi\/([\w-]{11})\//);
-        if (m) { id = m[1]; break; }
-      }
-      if (!id || !title) continue;
-      const parts = (findAll(l, 'metadataParts')[0] || []).map(p => ({
-        text: p?.text?.content || '',
-        label: p?.accessibilityLabel || '',
-      }));
-      const viewsPart = parts.find(p => /مشاهد|view/i.test(p.label + ' ' + p.text));
-      out.push({ id, title, views: parseCount(viewsPart ? (viewsPart.label || viewsPart.text) : null), published: null });
-    } catch { /* تجاهل */ }
+    const title = l?.metadata?.lockupMetadataViewModel?.title?.content;
+    let id = /^[\w-]{11}$/.test(l?.contentId || '') ? l.contentId : null;
+    if (!id) for (const u of findAll(l, 'url')) {
+      const m = typeof u === 'string' && u.match(/\/vi\/([\w-]{11})\//);
+      if (m) { id = m[1]; break; }
+    }
+    if (!id || !title) continue;
+    const parts = (findAll(l, 'metadataParts')[0] || []).map(p => p.accessibilityLabel || p?.text?.content || '');
+    const viewsPart = parts.find(p => /مشاهد|view/i.test(p));
+    out.push({ id, title, views: parseCount(viewsPart), published: null, kind: 'video' });
   }
-  const seen = new Set();
-  return out.filter(v => (seen.has(v.id) ? false : seen.add(v.id)));
+  return out;
+}
+
+function mergeVideos(...lists) {
+  const byId = new Map();
+  const order = [];
+  for (const list of lists) {
+    for (const v of list) {
+      if (!v || !v.id) continue;
+      const cur = byId.get(v.id);
+      if (!cur) { byId.set(v.id, { ...v }); order.push(v.id); continue; }
+      // نكمّل الناقص ونحدّث المشاهدات لو الرقم الجديد أدق/أحدث
+      if (v.views != null && (cur.views == null || v.views > cur.views)) cur.views = v.views;
+      if (!cur.published && v.published) cur.published = v.published;
+      if ((!cur.title || cur.title.length < v.title.length) && v.title) cur.title = v.title;
+      if (cur.kind !== 'video' && v.kind) cur.kind = v.kind;
+    }
+  }
+  return order.map(id => byId.get(id));
+}
+
+function readPrevious() {
+  try {
+    if (existsSync('data.json')) return JSON.parse(readFileSync('data.json', 'utf8'));
+  } catch { /* أول تشغيل */ }
+  return null;
 }
 
 async function main() {
   const base = 'https://www.youtube.com/channel/' + CHANNEL_ID;
+  const prev = readPrevious();
   const out = {
     channelId: CHANNEL_ID,
-    channel: { name: null, avatar: null },
+    channel: { name: (prev && prev.channel && prev.channel.name) || null, avatar: (prev && prev.channel && prev.channel.avatar) || null },
     stats: {},
     videos: [],
+    history: Array.isArray(prev && prev.history) ? prev.history.slice(-HISTORY_MAX) : [],
     sources: {},
     updatedAt: new Date().toISOString(),
   };
 
+  // 1) صفحة "حول"
   try {
     const html = await getText(base + '/about');
     const data = initialData(html);
     const subs = firstString(data, 'subscriberCountText');
     const views = firstString(data, 'viewCountText');
     const vids = firstString(data, 'videoCountText');
-    const title = html.match(/<meta property="og:title" content="([^"]*)"/);
-    const avatar = html.match(/<meta property="og:image" content="([^"]*)"/);
     out.stats.subscribers = parseCount(subs);
     out.stats.totalViews = parseCount(views);
     out.stats.videoCount = parseCount(vids);
-    out.stats.raw = { subscribers: subs, totalViews: views, videoCount: vids };
-    out.channel.name = title ? decodeXml(title[1]) : null;
-    out.channel.avatar = avatar ? decodeXml(avatar[1]) : null;
+    const title = html.match(/<meta property="og:title" content="([^"]*)"/);
+    const avatar = html.match(/<meta property="og:image" content="([^"]*)"/);
+    if (title) out.channel.name = decodeXml(title[1]);
+    if (avatar) out.channel.avatar = decodeXml(avatar[1]);
     out.sources.about = true;
   } catch (e) { out.sources.about = 'failed: ' + e.message; }
 
+  // 2) RSS
+  let rss = [];
   try {
-    const xml = await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL_ID);
-    out.videos = videosFromRss(xml);
-    out.sources.videos = 'rss';
+    rss = videosFromRss(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL_ID));
+    out.sources.rss = rss.length;
   } catch (e) { out.sources.rss = 'failed: ' + e.message; }
 
-  if (!out.videos.length) {
-    try {
-      const data = initialData(await getText(base + '/videos'));
-      out.videos = videosFromInitialData(data);
-      out.sources.videos = 'videos-tab';
-    } catch (e) { out.sources.videosTab = 'failed: ' + e.message; }
-  }
+  // 3) تبويب Shorts
+  let shorts = [];
+  try {
+    shorts = shortsFromPage(initialData(await getText(base + '/shorts')));
+    out.sources.shorts = shorts.length;
+  } catch (e) { out.sources.shorts = 'failed: ' + e.message; }
 
-  out.videos = out.videos.map(v => ({
+  // 4) تبويب الفيديوهات (الطويلة)
+  let longs = [];
+  try {
+    longs = videosFromPage(initialData(await getText(base + '/videos')));
+    out.sources.videos = longs.length;
+  } catch (e) { out.sources.videos = 'failed: ' + e.message; }
+
+  out.videos = mergeVideos(rss, shorts, longs).map(v => ({
     ...v,
     thumb: 'https://i.ytimg.com/vi/' + v.id + '/mqdefault.jpg',
     url: 'https://www.youtube.com/watch?v=' + v.id,
   }));
 
-  const ok = out.videos.length > 0 && out.stats.totalViews != null;
+  const last = out.history[out.history.length - 1];
+  if (out.stats.subscribers != null && out.stats.totalViews != null) {
+    if (!last || last.subs !== out.stats.subscribers || last.views !== out.stats.totalViews) {
+      out.history.push({ t: out.updatedAt, subs: out.stats.subscribers, views: out.stats.totalViews, videos: out.stats.videoCount });
+    }
+  }
+
+  const ok = out.videos.length >= 5 && out.stats.totalViews != null;
   console.log(JSON.stringify(out, null, 2));
-  if (!ok) process.exitCode = 1;
+  if (!ok) { console.error('incomplete data: videos=' + out.videos.length + ' views=' + out.stats.totalViews); process.exitCode = 1; }
 }
 
 main().catch(e => { console.error('FATAL', e); process.exit(1); });
