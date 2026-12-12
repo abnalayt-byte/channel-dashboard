@@ -90,17 +90,34 @@ function videosFromRss(xml) {
   }).filter(Boolean);
 }
 
+// نص Accessibility في شبكة Shorts بيبقى: "العنوان, عدد المشاهدات - تشغيل فيديو Shorts"
+function splitShortLabel(acc) {
+  let s = String(acc || '');
+  const play = s.indexOf(' - تشغيل');
+  if (play >= 0) s = s.slice(0, play);
+  const m = s.match(/^(.*),\s*((?:[\d.,]+\s*(?:ألف|الف|[KM]|مليون|مليار)?\s*)?(?:مشاهد\S*|لا مشاهدات|بدون مشاهدات|مشاهدة واحدة|مشاهدتان))\s*$/);
+  if (m) return { title: m[1].trim(), viewsText: m[2] };
+  const i = s.lastIndexOf(',');
+  if (i > 0) return { title: s.slice(0, i).trim(), viewsText: s.slice(i + 1).trim() };
+  return { title: s.trim(), viewsText: null };
+}
+function parseViewWords(t) {
+  if (!t) return null;
+  if (/لا مشاهدات|بدون مشاهدات/.test(t)) return 0;
+  if (/مشاهدة واحدة/.test(t)) return 1;
+  if (/مشاهدتان/.test(t)) return 2;
+  return parseCount(t);
+}
+
 // شبكة Shorts: العنوان والمشاهدات في accessibilityText، والمعرّف في entityId
 function shortsFromPage(data) {
   const out = [];
   for (const s of findAll(data, 'shortsLockupViewModel')) {
     const id = (String(s.entityId || '').match(/([\w-]{11})$/) || [])[1]
       || (findAll(s, 'videoId').find(v => typeof v === 'string' && /^[\w-]{11}$/.test(v)));
-    const acc = s.accessibilityText || '';
-    const viewsText = (acc.match(/([\d.,]+\s*(?:ألف|الف|[KM]|مليون)?)\s*مشاهد/) || [])[1] || null;
-    let title = acc.replace(/,\s*[\d.,]+\s*(?:ألف|الف|[KM]|مليون)?\s*مشاهد.*$/, '').trim();
+    const { title, viewsText } = splitShortLabel(s.accessibilityText);
     if (!id || !title) continue;
-    out.push({ id, title, views: parseCount(viewsText), published: null, kind: 'short' });
+    out.push({ id, title, views: parseViewWords(viewsText), published: null, kind: 'short' });
   }
   return out;
 }
