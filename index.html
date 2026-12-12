@@ -25,7 +25,7 @@ body{
   color:var(--text);
   font-family:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI","Dubai",Tahoma,system-ui,sans-serif;
   min-height:100vh;
-  padding:18px 14px calc(26px + env(safe-area-inset-bottom));
+  padding:18px 14px calc(40px + env(safe-area-inset-bottom));
 }
 .wrap{max-width:560px;margin:0 auto}
 header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
@@ -236,7 +236,7 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:20px;lin
         render(data);
         var when = data.updatedAt ? new Date(data.updatedAt) : null;
         document.getElementById('upd').textContent = when && !isNaN(when)
-          ? when.toLocaleString('ar-EG', {dateStyle:'medium', timeStyle:'short'})
+          ? when.toLocaleString('ar-EG-u-nu-latn', {dateStyle:'medium', timeStyle:'short'})
           : '—';
       })
       .catch(function(e){ fail(''); })
