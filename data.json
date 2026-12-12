@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 19,
-    "totalViews": 7188,
+    "totalViews": 7195,
     "videoCount": 57
   },
   "videos": [
     {
       "id": "FvtfhulNfm0",
       "title": "السر اللي ماحدش يعرفه 🥚🐉 | الساحر والتنين - الجزء 4",
-      "views": 21,
+      "views": 24,
       "published": "2026-12-12T08:01:22+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/FvtfhulNfm0/mqdefault.jpg",
@@ -85,7 +85,7 @@
     {
       "id": "l7SubaMzT5o",
       "title": "٣ ليالي في غار ثور... والدنيا كلها بتدور عليهم 🕋 | قصة الهجرة",
-      "views": 189,
+      "views": 191,
       "published": "2026-12-06T19:29:14+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/l7SubaMzT5o/mqdefault.jpg",
@@ -470,6 +470,12 @@
       "subs": 19,
       "views": 7188,
       "videos": 57
+    },
+    {
+      "t": "2026-12-12T19:28:26.236Z",
+      "subs": 19,
+      "views": 7195,
+      "videos": 57
     }
   ],
   "sources": {
@@ -478,5 +484,5 @@
     "shorts": 48,
     "videos": 1
   },
-  "updatedAt": "2026-12-12T16:21:48.194Z"
+  "updatedAt": "2026-12-12T19:28:26.236Z"
 }
