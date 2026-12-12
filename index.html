@@ -72,7 +72,7 @@ header{display:flex;align-items:center;gap:11px;margin-bottom:22px}
 
 /* ── الحكم ─────────────────────────────────── */
 .verdict{margin:26px 0 6px}
-.vhead{font-size:10.5px;color:var(--dim);letter-spacing:1.6px;margin-bottom:13px}
+.vhead{font-size:11px;color:var(--muted);letter-spacing:.2px;margin-bottom:13px;line-height:1.7}
 .vrow{
   display:block;text-decoration:none;color:inherit;
   padding:10px 0 11px 2px;border-right:2px solid transparent;
@@ -248,14 +248,14 @@ footer{margin-top:24px;font-size:10.5px;color:var(--dim);line-height:1.9;text-al
       var worst=byViews[0], best=byViews[byViews.length-1];
       mainVerdict.appendChild(el(
         '<div class="verdict">'+
-          '<div class="vhead">الحكم</div>'+
+          '<div class="vhead">أعلى وأقل عدد مشاهدات بين الفيديوهات الظاهرة</div>'+
           '<a class="vrow best" href="'+best.url+'" target="_blank" rel="noopener">'+
-            '<div class="vtop"><span class="vbadge">الأقوى</span><span class="vnum">'+fmt(best.views)+'</span></div>'+
+            '<div class="vtop"><span class="vbadge">الأعلى</span><span class="vnum">'+fmt(best.views)+'</span></div>'+
             '<div class="vtitle">'+esc(best.title)+'</div></a>'+
           '<a class="vrow worst" href="'+worst.url+'" target="_blank" rel="noopener">'+
-            '<div class="vtop"><span class="vbadge">الأضعف</span><span class="vnum">'+fmt(worst.views)+'</span></div>'+
+            '<div class="vtop"><span class="vbadge">الأقل</span><span class="vnum">'+fmt(worst.views)+'</span></div>'+
             '<div class="vtitle">'+esc(worst.title)+'</div></a>'+
-          '<div class="vnote">بين '+fmt(pool.length)+' فيديو عدّى عليهم يوم</div>'+
+          '<div class="vnote">مشاهدات متراكمة وأعمار مختلفة · بين '+fmt(pool.length)+' فيديو عدّى عليهم يوم</div>'+
         '</div>'));
     }
 
