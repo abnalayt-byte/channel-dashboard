@@ -4,246 +4,306 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>لوحة القناة — حكاية وحكمة</title>
-<meta name="theme-color" content="#0b0e13">
+<meta name="theme-color" content="#0a0c10">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="لوحة القناة">
-<meta name="description" content="أرقام قناة حكاية وحكمة على يوتيوب: المشتركون، المشاهدات، وأداء آخر الفيديوهات.">
+<meta name="description" content="أرقام قناة حكاية وحكمة على يوتيوب: المشتركون، المشاهدات، وأداء كل فيديو.">
 <style>
 :root{
-  --ink:#0b0e13; --card:#161d2a; --card2:#1d2534; --line:#28313f;
-  --text:#f4f1ea; --muted:#9aa6b6; --gold:#dcb56a; --gold-soft:#f0d7a4;
-  --teal:#6fd0c4; --rose:#e2837a; --ok:#7ec98a; --radius:20px;
-  --shadow:0 14px 34px rgba(0,0,0,.35);
+  --bg:#0a0c10;
+  --surface:rgba(255,255,255,.028);
+  --hair:rgba(255,255,255,.075);
+  --text:#f2eee6;
+  --muted:#8b95a5;
+  --dim:#5f6876;
+  --gold:#d9b36a;
+  --gold-dim:rgba(217,179,106,.45);
+  --rose:#d98a80;
+  --radius:22px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
 body{
-  background:
-    radial-gradient(900px 420px at 85% -10%, rgba(220,181,106,.10), transparent 60%),
-    radial-gradient(700px 400px at 5% 5%, rgba(111,208,196,.07), transparent 60%),
-    var(--ink);
+  background:var(--bg);
   color:var(--text);
   font-family:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI","Dubai",Tahoma,system-ui,sans-serif;
   min-height:100vh;
-  padding:18px 14px calc(40px + env(safe-area-inset-bottom));
+  padding:20px 18px calc(38px + env(safe-area-inset-bottom));
+  -webkit-font-smoothing:antialiased;
 }
-.wrap{max-width:560px;margin:0 auto}
-header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.av{
-  width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;
-  border:2px solid rgba(220,181,106,.55);background:var(--card2);
-  box-shadow:0 6px 18px rgba(0,0,0,.4);
-}
-.av.placeholder{display:flex;align-items:center;justify-content:center;font-size:22px}
-.hname{font-size:19px;font-weight:700;letter-spacing:.2px}
-.hsub{font-size:12.5px;color:var(--muted);margin-top:2px}
+.wrap{max-width:520px;margin:0 auto}
+
+/* ── رأس الصفحة ───────────────────────────── */
+header{display:flex;align-items:center;gap:11px;margin-bottom:22px}
+.av{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:#141a24;
+    border:1px solid var(--hair)}
+.av.ph{display:flex;align-items:center;justify-content:center;font-size:17px}
+.hname{font-size:14.5px;font-weight:600;letter-spacing:.2px;line-height:1.3}
+.hsub{font-size:11px;color:var(--dim);margin-top:3px;letter-spacing:.3px}
 .refresh{
-  margin-inline-start:auto;background:rgba(255,255,255,.045);border:1px solid var(--line);
-  color:var(--gold-soft);font-family:inherit;font-size:13px;padding:9px 13px;border-radius:14px;
-  display:flex;align-items:center;gap:6px;cursor:pointer;
+  margin-inline-start:auto;width:36px;height:36px;border-radius:50%;
+  background:transparent;border:1px solid var(--hair);color:var(--gold);
+  font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:transform .2s ease, border-color .2s ease;
 }
-.refresh:active{transform:scale(.97)}
-.refresh.busy{opacity:.6}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}
-.stat{
-  background:linear-gradient(160deg,var(--card),var(--card2));
-  border:1px solid var(--line);border-radius:var(--radius);padding:13px 10px;text-align:center;
-  box-shadow:var(--shadow);
+.refresh:active{transform:scale(.94)}
+.refresh.busy{animation:spin 1s linear infinite;border-color:var(--gold-dim)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── الأرقام الكبيرة ──────────────────────── */
+.hero{
+  background:var(--surface);border:1px solid var(--hair);border-radius:var(--radius);
+  padding:20px 18px 16px;display:grid;grid-template-columns:1fr 1px 1fr;gap:16px;
 }
-.stat .k{font-size:11.5px;color:var(--muted);margin-bottom:6px;line-height:1.3}
-.stat .v{font-size:23px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.4px}
-.stat.gold .v{color:var(--gold-soft)}
-.stat.teal .v{color:var(--teal)}
-h2{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 9px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.hl{
-  border-radius:var(--radius);padding:12px;border:1px solid var(--line);
-  background:linear-gradient(155deg,rgba(255,255,255,.045),rgba(255,255,255,.01));
-  display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;min-height:0;
+.metric .label{font-size:11.5px;color:var(--muted);letter-spacing:.4px;margin-bottom:9px}
+.metric .value{
+  font-size:clamp(30px,10.5vw,42px);line-height:1;font-weight:600;
+  font-variant-numeric:tabular-nums;letter-spacing:-.5px;
 }
-.hl.best{border-color:rgba(220,181,106,.45);box-shadow:0 0 0 1px rgba(220,181,106,.12) inset}
-.hl.worst{border-color:rgba(226,131,122,.32)}
-.hl .tag{font-size:11.5px;display:flex;align-items:center;gap:5px;color:var(--muted)}
-.hl.best .tag{color:var(--gold-soft)}
-.hl.worst .tag{color:var(--rose)}
-.hl .ttl{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:38px}
-.hl .num{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
-.hl.best .num{color:var(--gold-soft)}
-.hl.worst .num{color:var(--rose)}
-.hl .num small{font-size:11px;color:var(--muted);font-weight:400;margin-inline-start:4px}
-.caption{font-size:11.5px;color:var(--muted);margin:8px 4px 0;line-height:1.5}
-.list{display:flex;flex-direction:column;gap:8px}
-.row{
-  display:flex;gap:11px;align-items:center;text-decoration:none;color:inherit;
-  background:linear-gradient(160deg,var(--card),rgba(29,37,52,.6));
-  border:1px solid var(--line);border-radius:16px;padding:9px;
+.delta{margin-top:10px;font-size:11.5px;display:flex;align-items:baseline;gap:4px;min-height:15px}
+.delta .arrow{font-size:9px;transform:translateY(-1px)}
+.delta.up{color:var(--gold)}
+.delta.down{color:var(--rose)}
+.delta.flat{color:var(--dim)}
+.delta .when{color:var(--dim);font-size:10.5px}
+.vline{background:var(--hair);align-self:stretch}
+.hero-foot{grid-column:1 / -1;border-top:1px solid var(--hair);margin-top:2px;padding-top:12px;
+  font-size:11px;color:var(--dim);display:flex;justify-content:space-between;letter-spacing:.3px}
+
+/* ── الحكم ─────────────────────────────────── */
+.verdict{margin:26px 0 6px}
+.vhead{font-size:10.5px;color:var(--dim);letter-spacing:1.6px;margin-bottom:13px}
+.vrow{
+  display:flex;align-items:center;gap:11px;text-decoration:none;color:inherit;
+  padding:9px 0 9px 12px;border-right:2px solid transparent;
 }
-.row:active{background:var(--card2)}
-.row img{width:104px;height:58px;border-radius:11px;object-fit:cover;flex:0 0 auto;background:var(--card2)}
-.row .info{min-width:0;flex:1}
-.row .t{font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.row .m{font-size:11.5px;color:var(--muted);margin-top:5px;display:flex;gap:8px;flex-wrap:wrap}
-.row .m b{color:var(--gold-soft);font-weight:600}
-.dot{opacity:.45}
-footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:20px;line-height:1.7}
-.state{
-  background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);
-  border-radius:var(--radius);padding:22px 16px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.8;
-}
-.state b{color:var(--text);display:block;font-size:15px;margin-bottom:6px}
-.state button{
-  margin-top:12px;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#20180a;
-  border:0;border-radius:14px;padding:11px 22px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;
-}
-.skel{background:linear-gradient(90deg,#1a2231,#222c3d,#1a2231);background-size:200% 100%;animation:sh 1.3s infinite;border-radius:8px;color:transparent}
-@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.vrow.best{border-right-color:var(--gold)}
+.vrow.worst{border-right-color:rgba(217,138,128,.42)}
+.vbadge{font-size:10.5px;letter-spacing:.6px;flex:0 0 auto;padding-inline-start:10px}
+.vrow.best .vbadge{color:var(--gold)}
+.vrow.worst .vbadge{color:var(--rose);opacity:.85}
+.vtitle{font-size:12.5px;color:var(--muted);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vnum{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;flex:0 0 auto;letter-spacing:-.2px}
+.vrow.best .vnum{color:var(--gold)}
+.vrow.worst .vnum{color:var(--muted)}
+.vnote{font-size:10.5px;color:var(--dim);padding-inline-start:12px;margin-top:4px}
+
+/* ── قائمة الفيديوهات ──────────────────────── */
+.list{margin-top:26px}
+.lhead{display:flex;align-items:baseline;justify-content:space-between;
+  font-size:10.5px;color:var(--dim);letter-spacing:1.6px;padding-bottom:11px;border-bottom:1px solid var(--hair)}
+.row{display:flex;gap:11px;align-items:center;text-decoration:none;color:inherit;
+  padding:9px 0;border-bottom:1px solid rgba(255,255,255,.045)}
+.row img{width:58px;height:33px;border-radius:7px;object-fit:cover;flex:0 0 auto;background:#141a24;opacity:.92}
+.row .body{flex:1;min-width:0}
+.row .line{display:flex;align-items:baseline;gap:10px}
+.row .t{font-size:12.5px;line-height:1.35;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#dfe3e9}
+.row .n{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;flex:0 0 auto;min-width:42px;text-align:left}
+.row.top .n{color:var(--gold)}
+.bar{height:3px;border-radius:2px;background:rgba(255,255,255,.05);margin-top:7px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:2px;background:var(--gold-dim)}
+.row.top .bar i{background:var(--gold)}
+
+/* ── حالات ────────────────────────────────── */
+footer{margin-top:24px;font-size:10.5px;color:var(--dim);line-height:1.9;text-align:center}
+.state{border:1px solid var(--hair);border-radius:var(--radius);padding:26px 18px;text-align:center;
+  color:var(--muted);font-size:12.5px;line-height:1.9}
+.state b{display:block;color:var(--text);font-size:14px;margin-bottom:6px;font-weight:600}
+.state button{margin-top:14px;background:transparent;border:1px solid var(--gold-dim);color:var(--gold);
+  border-radius:14px;padding:10px 20px;font-family:inherit;font-size:12.5px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div id="avBox"><div class="av placeholder">🎬</div></div>
+    <div id="avBox"><div class="av ph">🎬</div></div>
     <div>
       <div class="hname" id="cname">حكاية وحكمة</div>
-      <div class="hsub">لوحة القناة على يوتيوب</div>
+      <div class="hsub">لوحة القناة</div>
     </div>
-    <button class="refresh" id="btn" type="button">↻ تحديث</button>
+    <button class="refresh" id="btn" type="button" aria-label="تحديث">↻</button>
   </header>
 
-  <div class="stats">
-    <div class="stat gold"><div class="k">المشتركون</div><div class="v" id="s-sub">—</div></div>
-    <div class="stat"><div class="k">إجمالي المشاهدات</div><div class="v" id="s-views">—</div></div>
-    <div class="stat teal"><div class="k">الفيديوهات</div><div class="v" id="s-vids">—</div></div>
-  </div>
+  <section class="hero">
+    <div class="metric">
+      <div class="label">المشتركون</div>
+      <div class="value" id="v-subs">—</div>
+      <div class="delta" id="d-subs"></div>
+    </div>
+    <div class="vline"></div>
+    <div class="metric">
+      <div class="label">المشاهدات</div>
+      <div class="value" id="v-views">—</div>
+      <div class="delta" id="d-views"></div>
+    </div>
+    <div class="hero-foot">
+      <span id="v-count">—</span>
+      <span id="v-since"></span>
+    </div>
+  </section>
 
-  <div id="main">
-    <div class="state">بجيب الأرقام…</div>
-  </div>
+  <div id="verdict"></div>
+  <div id="list"></div>
 
   <footer>
-    الأرقام دي من بيانات يوتيوب العامة، وبتتحدث لوحدها كل كام ساعة.<br>
+    الأرقام من بيانات يوتيوب العامة، وبتتحدث لوحدها كل شوية.<br>
     آخر تحديث: <span id="upd">—</span>
   </footer>
 </div>
 
 <script>
 (function(){
-  var CHANNEL_URL = 'https://www.youtube.com/channel/UCV0u1LzQxRpMlqhXL8bmb3w';
-  var RECENT_SHOWN = 12;
-  var main = document.getElementById('main');
+  var mainVerdict = document.getElementById('verdict');
+  var mainList = document.getElementById('list');
   var btn = document.getElementById('btn');
+  var DAY = 86400000;
 
   function fmt(n){
     if(n===null||n===undefined) return '—';
     try { return Number(n).toLocaleString('en-US'); } catch(e){ return String(n); }
   }
-  function plural(n, one, two, few, many){
-    if(n===1) return one;
-    if(n===2) return two;
-    if(n>=3 && n<=10) return few.replace('{}', n);
-    return many.replace('{}', n);
+  function esc(s){ return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function el(html){ var d=document.createElement('div'); d.innerHTML=html.trim(); return d.firstChild; }
+  function arabicPlural(n,one,two,few,many){
+    if(n===1) return one; if(n===2) return two;
+    if(n>=3&&n<=10) return few.replace('{}',n);
+    return many.replace('{}',n);
   }
   function ago(iso){
-    if(!iso) return '';
-    var t = Date.parse(iso);
-    if(isNaN(t)) return '';
-    var s = Math.max(0, (Date.now()-t)/1000);
-    var m = s/60, h = m/60, d = h/24;
-    if(m < 1) return 'الآن';
-    if(m < 60) { var mi = Math.round(m); return 'قبل ' + plural(mi,'دقيقة','دقيقتين','{} دقائق','{} دقيقة'); }
-    if(h < 24) { var hi = Math.round(h); return 'قبل ' + plural(hi,'ساعة','ساعتين','{} ساعات','{} ساعة'); }
-    var di = Math.round(d);
-    return 'قبل ' + plural(di,'يوم','يومين','{} أيام','{} يوم');
+    var t=Date.parse(iso); if(isNaN(t)) return '';
+    var s=Math.max(0,(Date.now()-t)/1000), m=s/60, h=m/60, d=h/24;
+    if(m<1) return 'الآن';
+    if(m<60){ var mi=Math.round(m); return 'قبل '+arabicPlural(mi,'دقيقة','دقيقتين','{} دقائق','{} دقيقة'); }
+    if(h<24){ var hi=Math.round(h); return 'قبل '+arabicPlural(hi,'ساعة','ساعتين','{} ساعات','{} ساعة'); }
+    var di=Math.round(d); return 'قبل '+arabicPlural(di,'يوم','يومين','{} أيام','{} يوم');
   }
-  function esc(s){ return String(s||'').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function el(html){ var d=document.createElement('div'); d.innerHTML=html.trim(); return d.firstChild; }
-
-  function videoRow(v){
-    var a = el('<a class="row" href="'+v.url+'" target="_blank" rel="noopener">'+
-      '<img loading="lazy" alt="" src="'+v.thumb+'">'+
-      '<div class="info"><div class="t">'+esc(v.title)+'</div>'+
-      '<div class="m"><b>'+(v.views==null?'—':fmt(v.views))+' مشاهدة</b>'+
-      (v.published?'<span class="dot">•</span><span>'+ago(v.published)+'</span>':'')+
-      '</div></div></a>');
-    a.querySelector('img').onerror = function(){ this.style.visibility='hidden'; };
-    return a;
+  function countUp(node, target, ms){
+    if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ node.textContent=fmt(target); return; }
+    var start=null, dur=ms||550;
+    function step(ts){
+      if(!start) start=ts;
+      var p=Math.min(1,(ts-start)/dur), e=1-Math.pow(1-p,3);
+      node.textContent=fmt(Math.round(target*e));
+      if(p<1) requestAnimationFrame(step); else node.textContent=fmt(target);
+    }
+    requestAnimationFrame(step);
   }
 
-  function highlight(kind, v){
-    var isBest = kind === 'best';
-    var a = el('<a class="hl '+(isBest?'best':'worst')+'" href="'+v.url+'" target="_blank" rel="noopener">'+
-      '<div class="tag">'+(isBest?'🔥 الأقوى':'💤 الأضعف')+'</div>'+
-      '<div class="ttl">'+esc(v.title)+'</div>'+
-      '<div class="num">'+fmt(v.views)+'<small>&nbsp;مشاهدة</small></div></a>');
-    return a;
+  // مقارنة بأقرب قراءة عمرها قريب من 24 ساعة، وإلا بأقدم قراءة عندنا
+  function delta(history, key, current){
+    if(!Array.isArray(history) || history.length<2 || current==null) return null;
+    var now=Date.now();
+    var older=history.filter(function(h){ return h && h[key]!=null && (now-Date.parse(h.t))>3600*1000; });
+    if(!older.length) return null;
+    var ref=older.reduce(function(best,h){
+      var age=now-Date.parse(h.t);
+      return Math.abs(age-DAY)<Math.abs(now-Date.parse(best.t)-DAY) ? h : best;
+    }, older[0]);
+    var ageH=(now-Date.parse(ref.t))/3600000;
+    return {
+      diff: current - ref[key],
+      when: ageH>=18 ? 'خلال 24 ساعة' : 'من آخر قراءة'
+    };
+  }
+  function paintDelta(node, d){
+    if(!d){ node.innerHTML=''; return; }
+    if(d.diff>0) node.innerHTML='<span class="arrow">▲</span>'+fmt(d.diff)+' <span class="when">'+d.when+'</span>';
+    else if(d.diff<0) node.innerHTML='<span class="arrow">▼</span>'+fmt(Math.abs(d.diff))+' <span class="when">'+d.when+'</span>';
+    else node.innerHTML='بدون تغيير <span class="when">'+d.when+'</span>';
+    node.className='delta '+(d.diff>0?'up':d.diff<0?'down':'flat');
   }
 
   function render(data){
-    if(data.channel && data.channel.name) document.getElementById('cname').textContent = data.channel.name;
-    if(data.channel && data.channel.avatar){
-      var img = el('<img class="av" alt="" src="'+data.channel.avatar+'">');
-      var box = document.getElementById('avBox');
-      box.innerHTML = ''; box.appendChild(img);
+    var ch=data.channel||{}, st=data.stats||{};
+    if(ch.name) document.getElementById('cname').textContent=ch.name;
+    if(ch.avatar){
+      var img=el('<img class="av" alt="" src="'+ch.avatar+'">');
+      var box=document.getElementById('avBox'); box.innerHTML=''; box.appendChild(img);
     }
-    var st = data.stats || {};
-    document.getElementById('s-sub').textContent = fmt(st.subscribers);
-    document.getElementById('s-views').textContent = fmt(st.totalViews);
-    document.getElementById('s-vids').textContent = fmt(st.videoCount);
+    countUp(document.getElementById('v-subs'), st.subscribers==null?0:st.subscribers);
+    countUp(document.getElementById('v-views'), st.totalViews==null?0:st.totalViews);
+    document.getElementById('v-count').textContent = st.videoCount!=null ? fmt(st.videoCount)+' فيديو على القناة' : '';
+    var hist=data.history||[];
+    paintDelta(document.getElementById('d-subs'), delta(hist,'subs',st.subscribers));
+    paintDelta(document.getElementById('d-views'), delta(hist,'views',st.totalViews));
 
-    var vids = (data.videos || []).filter(function(v){ return v && v.id; }).slice(0, RECENT_SHOWN);
-    main.innerHTML = '';
-
-    if(!vids.length){
-      main.appendChild(el('<div class="state"><b>مفيش فيديوهات ظاهرة دلوقتي</b>جرّب تحديث الصفحة بعد شوية.</div>'));
+    var videos=(data.videos||[]).filter(function(v){return v&&v.id;});
+    mainVerdict.innerHTML=''; mainList.innerHTML='';
+    if(!videos.length){
+      mainList.appendChild(el('<div class="state"><b>مفيش فيديوهات ظاهرة دلوقتي</b>جرّب تحديث الصفحة بعد شوية.</div>'));
       return;
     }
 
-    // مقارنة الأقوى والأضعف بين الفيديوهات اللي عدّى عليها يوم على الأقل
-    var dayAgo = Date.now() - 24*3600*1000;
-    var matured = vids.filter(function(v){ return v.views != null && v.published && Date.parse(v.published) < dayAgo; });
-    var pool = matured.length >= 2 ? matured : vids.filter(function(v){ return v.views != null; });
-    if(pool.length >= 2){
-      var sorted = pool.slice().sort(function(a,b){ return a.views - b.views; });
-      var worst = sorted[0], best = sorted[sorted.length-1];
-      var pair = el('<div class="pair"></div>');
-      pair.appendChild(highlight('best', best));
-      pair.appendChild(highlight('worst', worst));
-      main.appendChild(el('<h2>اللي شغال واللي لأ</h2>'));
-      main.appendChild(pair);
-      main.appendChild(el('<div class="caption">'+(matured.length>=2 ? 'بين آخر ' + pool.length + ' فيديو عدّى عليهم يوم على الأقل.' : 'بين آخر ' + pool.length + ' فيديو.')+'</div>'));
+    // الأقوى والأضعف: الأضعف بيتحسب بين اللي عدّى عليهم يوم، عشان فيديو لسه نازل مايتحكمش عليه
+    var dayAgo=Date.now()-DAY;
+    var matured=videos.filter(function(v){
+      return v.views!=null && (!v.published || Date.parse(v.published)<dayAgo);
+    });
+    var pool=matured.length>=2?matured:videos.filter(function(v){return v.views!=null;});
+    if(pool.length>=2){
+      var byViews=pool.slice().sort(function(a,b){ return (a.views-b.views) || (Date.parse(b.published||0)-Date.parse(a.published||0)); });
+      var worst=byViews[0], best=byViews[byViews.length-1];
+      mainVerdict.appendChild(el(
+        '<div class="verdict">'+
+          '<div class="vhead">الحكم</div>'+
+          '<a class="vrow best" href="'+best.url+'" target="_blank" rel="noopener">'+
+            '<span class="vbadge">الأقوى</span>'+
+            '<span class="vtitle">'+esc(best.title)+'</span>'+
+            '<span class="vnum">'+fmt(best.views)+'</span></a>'+
+          '<a class="vrow worst" href="'+worst.url+'" target="_blank" rel="noopener">'+
+            '<span class="vbadge">الأضعف</span>'+
+            '<span class="vtitle">'+esc(worst.title)+'</span>'+
+            '<span class="vnum">'+fmt(worst.views)+'</span></a>'+
+          '<div class="vnote">بين '+fmt(pool.length)+' فيديو عدّى عليهم يوم</div>'+
+        '</div>'));
     }
 
-    main.appendChild(el('<h2>آخر الفيديوهات</h2>'));
-    var list = el('<div class="list"></div>');
-    vids.forEach(function(v){ list.appendChild(videoRow(v)); });
-    main.appendChild(list);
+    // قائمة كل الفيديوهات + شريط لكل واحد
+    var max=1;
+    videos.forEach(function(v){ if(v.views>max) max=v.views; });
+    var list=el('<div class="list"><div class="lhead"><span>الفيديوهات</span><span>'+fmt(videos.length)+'</span></div></div>');
+    videos.forEach(function(v){
+      var pct = v.views>0 ? Math.max(1.5, Math.sqrt(v.views/max)*100) : 0;
+      var isTop = v.views===max && max>0;
+      var row=el('<a class="row'+(isTop?' top':'')+'" href="'+v.url+'" target="_blank" rel="noopener">'+
+        '<img loading="lazy" alt="" src="'+v.thumb+'">'+
+        '<div class="body">'+
+          '<div class="line"><span class="t">'+esc(v.title)+'</span>'+
+          '<span class="n">'+(v.views==null?'—':fmt(v.views))+'</span></div>'+
+          '<div class="bar"><i style="width:'+pct.toFixed(1)+'%"></i></div>'+
+        '</div></a>');
+      row.querySelector('img').onerror=function(){ this.style.visibility='hidden'; };
+      list.appendChild(row);
+    });
+    mainList.appendChild(list);
+
+    var since=videos.filter(function(v){return v.published;}).sort(function(a,b){return Date.parse(b.published)-Date.parse(a.published);})[0];
+    if(since) document.getElementById('v-since').textContent='آخر فيديو '+ago(since.published);
   }
 
-  function fail(msg){
-    main.innerHTML = '';
-    var box = el('<div class="state"><b>مش قادر أجيب الأرقام دلوقتي</b>'+esc(msg||'يمكن النت قطع أو يوتيوب مش راضي يرد.')+'</div>');
-    var b = el('<button type="button">جرّب تاني</button>');
-    b.onclick = load;
-    box.appendChild(b);
-    main.appendChild(box);
+  function fail(){
+    mainVerdict.innerHTML=''; mainList.innerHTML='';
+    var box=el('<div class="state"><b>مش قادر أجيب الأرقام دلوقتي</b>يمكن النت قطع أو يوتيوب مش راضي يرد.</div>');
+    var b=el('<button type="button">جرّب تاني</button>');
+    b.onclick=load; box.appendChild(b); mainList.appendChild(box);
   }
 
   function load(){
     btn.classList.add('busy');
-    fetch('data.json?t=' + Date.now(), {cache:'no-store'})
-      .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    fetch('data.json?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(data){
         render(data);
-        var when = data.updatedAt ? new Date(data.updatedAt) : null;
-        document.getElementById('upd').textContent = when && !isNaN(when)
-          ? when.toLocaleString('ar-EG-u-nu-latn', {dateStyle:'medium', timeStyle:'short'})
-          : '—';
+        var when=data.updatedAt?new Date(data.updatedAt):null;
+        document.getElementById('upd').textContent =
+          when && !isNaN(when) ? when.toLocaleString('ar-EG-u-nu-latn',{dateStyle:'medium',timeStyle:'short'}) : '—';
       })
-      .catch(function(e){ fail(''); })
+      .catch(fail)
       .then(function(){ btn.classList.remove('busy'); });
   }
 
-  btn.onclick = load;
+  btn.onclick=load;
   load();
 })();
 </script>
