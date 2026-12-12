@@ -74,16 +74,18 @@ header{display:flex;align-items:center;gap:11px;margin-bottom:22px}
 .verdict{margin:26px 0 6px}
 .vhead{font-size:10.5px;color:var(--dim);letter-spacing:1.6px;margin-bottom:13px}
 .vrow{
-  display:flex;align-items:center;gap:11px;text-decoration:none;color:inherit;
-  padding:9px 0 9px 12px;border-right:2px solid transparent;
+  display:block;text-decoration:none;color:inherit;
+  padding:10px 0 11px 2px;border-right:2px solid transparent;
 }
+.vtop{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .vrow.best{border-right-color:var(--gold)}
 .vrow.worst{border-right-color:rgba(217,138,128,.42)}
-.vbadge{font-size:10.5px;letter-spacing:.6px;flex:0 0 auto;padding-inline-start:10px}
+.vbadge{font-size:10.5px;letter-spacing:.6px;padding-inline-start:10px}
 .vrow.best .vbadge{color:var(--gold)}
 .vrow.worst .vbadge{color:var(--rose);opacity:.85}
-.vtitle{font-size:12.5px;color:var(--muted);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.vnum{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;flex:0 0 auto;letter-spacing:-.2px}
+.vtitle{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:6px;padding-inline-start:10px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vnum{font-size:23px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.3px}
 .vrow.best .vnum{color:var(--gold)}
 .vrow.worst .vnum{color:var(--muted)}
 .vnote{font-size:10.5px;color:var(--dim);padding-inline-start:12px;margin-top:4px}
@@ -248,13 +250,11 @@ footer{margin-top:24px;font-size:10.5px;color:var(--dim);line-height:1.9;text-al
         '<div class="verdict">'+
           '<div class="vhead">الحكم</div>'+
           '<a class="vrow best" href="'+best.url+'" target="_blank" rel="noopener">'+
-            '<span class="vbadge">الأقوى</span>'+
-            '<span class="vtitle">'+esc(best.title)+'</span>'+
-            '<span class="vnum">'+fmt(best.views)+'</span></a>'+
+            '<div class="vtop"><span class="vbadge">الأقوى</span><span class="vnum">'+fmt(best.views)+'</span></div>'+
+            '<div class="vtitle">'+esc(best.title)+'</div></a>'+
           '<a class="vrow worst" href="'+worst.url+'" target="_blank" rel="noopener">'+
-            '<span class="vbadge">الأضعف</span>'+
-            '<span class="vtitle">'+esc(worst.title)+'</span>'+
-            '<span class="vnum">'+fmt(worst.views)+'</span></a>'+
+            '<div class="vtop"><span class="vbadge">الأضعف</span><span class="vnum">'+fmt(worst.views)+'</span></div>'+
+            '<div class="vtitle">'+esc(worst.title)+'</div></a>'+
           '<div class="vnote">بين '+fmt(pool.length)+' فيديو عدّى عليهم يوم</div>'+
         '</div>'));
     }
