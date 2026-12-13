@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 19,
-    "totalViews": 7241,
+    "totalViews": 7252,
     "videoCount": 58
   },
   "videos": [
     {
       "id": "aeQZCmKXKjc",
       "title": "الصدق أقوى من أي سحر ✨ | تعويذة الصدق - الجزء 5 والأخير",
-      "views": 26,
+      "views": 31,
       "published": "2026-12-13T08:03:31+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/aeQZCmKXKjc/mqdefault.jpg",
@@ -22,7 +22,7 @@
     {
       "id": "FvtfhulNfm0",
       "title": "السر اللي ماحدش يعرفه 🥚🐉 | الساحر والتنين - الجزء 4",
-      "views": 38,
+      "views": 39,
       "published": "2026-12-12T08:01:22+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/FvtfhulNfm0/mqdefault.jpg",
@@ -40,7 +40,7 @@
     {
       "id": "TfS2GNLWxJE",
       "title": "التعويذة مأثرتش فيها... الكره بيرجع لصاحبه 😱 | تعويذة الصدق - الجزء 4",
-      "views": 1099,
+      "views": 1100,
       "published": "2026-12-11T07:20:57+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/TfS2GNLWxJE/mqdefault.jpg",
@@ -85,7 +85,7 @@
     {
       "id": "9XiKTUMcwcM",
       "title": "أبويا كان أطيب إنسان في القرية... وأنا هروح للساحر بنفسي 😢 | تعويذة الصدق - الجزء 2",
-      "views": 25,
+      "views": 28,
       "published": "2026-12-07T07:19:18+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/9XiKTUMcwcM/mqdefault.jpg",
@@ -112,7 +112,7 @@
     {
       "id": "2ZH2KFCMyx0",
       "title": "محمد سيد الكونين والثقلين ﷺ | أبيات من البردة تريّح القلب 🕌",
-      "views": 37,
+      "views": 40,
       "published": "2026-12-05T20:42:29+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2ZH2KFCMyx0/mqdefault.jpg",
@@ -211,7 +211,7 @@
     {
       "id": "d1EoxXX-RiY",
       "title": "قصة التاجر الأمين كاملة... فقير لقى كنز واختار الأمانة 💛 | التاجر الأمين - القصة كاملة",
-      "views": 7,
+      "views": 8,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/d1EoxXX-RiY/mqdefault.jpg",
@@ -482,6 +482,12 @@
       "subs": 19,
       "views": 7241,
       "videos": 58
+    },
+    {
+      "t": "2026-12-13T19:26:54.699Z",
+      "subs": 19,
+      "views": 7252,
+      "videos": 58
     }
   ],
   "sources": {
@@ -490,5 +496,5 @@
     "shorts": 48,
     "videos": 1
   },
-  "updatedAt": "2026-12-13T16:18:44.904Z"
+  "updatedAt": "2026-12-13T19:26:54.699Z"
 }
