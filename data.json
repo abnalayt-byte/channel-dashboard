@@ -6,10 +6,19 @@
   },
   "stats": {
     "subscribers": 19,
-    "totalViews": 7195,
-    "videoCount": 57
+    "totalViews": 7241,
+    "videoCount": 58
   },
   "videos": [
+    {
+      "id": "aeQZCmKXKjc",
+      "title": "الصدق أقوى من أي سحر ✨ | تعويذة الصدق - الجزء 5 والأخير",
+      "views": 0,
+      "published": "2026-12-13T08:03:31+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/aeQZCmKXKjc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aeQZCmKXKjc"
+    },
     {
       "id": "FvtfhulNfm0",
       "title": "السر اللي ماحدش يعرفه 🥚🐉 | الساحر والتنين - الجزء 4",
@@ -140,7 +149,7 @@
       "id": "o0-724s9eAs",
       "title": "القرية اللي بقى يحكمها ساحر... واللي يعصاه يبقى حجر 😨 | تعويذة الصدق - الجزء 1",
       "views": 84,
-      "published": "2026-12-05T08:10:34+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/o0-724s9eAs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=o0-724s9eAs"
@@ -441,15 +450,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/jHdKz-gNA0k/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jHdKz-gNA0k"
-    },
-    {
-      "id": "YIrxsjswD7Y",
-      "title": "غار ثور | لا تحزن إن الله معنا 🌙 قصة من الهجرة النبوية",
-      "views": 732,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/YIrxsjswD7Y/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YIrxsjswD7Y"
     }
   ],
   "history": [
@@ -476,6 +476,12 @@
       "subs": 19,
       "views": 7195,
       "videos": 57
+    },
+    {
+      "t": "2026-12-13T08:13:02.770Z",
+      "subs": 19,
+      "views": 7241,
+      "videos": 58
     }
   ],
   "sources": {
@@ -484,5 +490,5 @@
     "shorts": 48,
     "videos": 1
   },
-  "updatedAt": "2026-12-13T05:04:10.527Z"
+  "updatedAt": "2026-12-13T08:13:02.770Z"
 }
