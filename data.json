@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 19,
-    "totalViews": 7304,
+    "totalViews": 7306,
     "videoCount": 59
   },
   "videos": [
     {
       "id": "odTL-k4cJrA",
       "title": "القوة الحقيقية 🐉🥚 | الساحر والتنين - الجزء 5 والأخير",
-      "views": 15,
+      "views": 16,
       "published": "2026-12-14T08:01:13+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/odTL-k4cJrA/mqdefault.jpg",
@@ -22,7 +22,7 @@
     {
       "id": "aeQZCmKXKjc",
       "title": "الصدق أقوى من أي سحر ✨ | تعويذة الصدق - الجزء 5 والأخير",
-      "views": 31,
+      "views": 32,
       "published": "2026-12-13T08:03:31+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/aeQZCmKXKjc/mqdefault.jpg",
@@ -494,6 +494,12 @@
       "subs": 19,
       "views": 7304,
       "videos": 59
+    },
+    {
+      "t": "2026-12-14T16:52:12.067Z",
+      "subs": 19,
+      "views": 7306,
+      "videos": 59
     }
   ],
   "sources": {
@@ -502,5 +508,5 @@
     "shorts": 48,
     "videos": 1
   },
-  "updatedAt": "2026-12-14T14:05:04.452Z"
+  "updatedAt": "2026-12-14T16:52:12.067Z"
 }
