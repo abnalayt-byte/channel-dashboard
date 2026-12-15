@@ -6,7 +6,7 @@
   },
   "stats": {
     "subscribers": 19,
-    "totalViews": 7338,
+    "totalViews": 7344,
     "videoCount": 60
   },
   "videos": [
@@ -69,6 +69,7 @@
       "title": "أرخص شقة في وسط البلد... والزرار اللي في الأسانسير بيودّي لدور مش موجود 🚪 | الطابق اللي مش موجود",
       "views": 26,
       "published": "2026-12-10T13:07:25+00:00",
+      "kind": "video",
       "thumb": "https://i.ytimg.com/vi/knF5S5Tr4yE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=knF5S5Tr4yE"
     },
@@ -129,7 +130,7 @@
     {
       "id": "2ZH2KFCMyx0",
       "title": "محمد سيد الكونين والثقلين ﷺ | أبيات من البردة تريّح القلب 🕌",
-      "views": 42,
+      "views": 43,
       "published": "2026-12-05T20:42:29+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2ZH2KFCMyx0/mqdefault.jpg",
@@ -505,13 +506,19 @@
       "subs": 19,
       "views": 7338,
       "videos": 60
+    },
+    {
+      "t": "2026-12-15T22:29:48.489Z",
+      "subs": 19,
+      "views": 7344,
+      "videos": 60
     }
   ],
   "sources": {
     "about": true,
     "rss": 15,
     "shorts": 48,
-    "videos": 0
+    "videos": 1
   },
-  "updatedAt": "2026-12-15T19:39:18.251Z"
+  "updatedAt": "2026-12-15T22:29:48.489Z"
 }
