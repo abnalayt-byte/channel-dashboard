@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7352,
+    "totalViews": 7357,
     "videoCount": 61
   },
   "videos": [
     {
       "id": "eJRL4FUv3Bo",
       "title": "قصة الساحر والتنين كاملة... تنين فضل لوحده ألف سنة لحد ما لقى ابنه 🐉🥚 | القصة الكاملة",
-      "views": 38,
+      "views": 46,
       "published": "2026-12-16T08:03:28+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/eJRL4FUv3Bo/mqdefault.jpg",
@@ -524,6 +524,12 @@
       "subs": 20,
       "views": 7352,
       "videos": 61
+    },
+    {
+      "t": "2026-12-16T21:51:15.158Z",
+      "subs": 20,
+      "views": 7357,
+      "videos": 61
     }
   ],
   "sources": {
@@ -532,5 +538,5 @@
     "shorts": 48,
     "videos": 1
   },
-  "updatedAt": "2026-12-16T18:55:43.672Z"
+  "updatedAt": "2026-12-16T21:51:15.158Z"
 }
