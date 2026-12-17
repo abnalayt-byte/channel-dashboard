@@ -7,13 +7,22 @@
   "stats": {
     "subscribers": 20,
     "totalViews": 7409,
-    "videoCount": 61
+    "videoCount": 62
   },
   "videos": [
     {
+      "id": "grH22RwSr5w",
+      "title": "ميّة على النار علشان تسكّت ولادها الجعانين... واللي سمعها كان عمر بن الخطاب | قدر على النار",
+      "views": 0,
+      "published": "2026-12-17T19:26:39+00:00",
+      "kind": "video",
+      "thumb": "https://i.ytimg.com/vi/grH22RwSr5w/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=grH22RwSr5w"
+    },
+    {
       "id": "eJRL4FUv3Bo",
       "title": "قصة الساحر والتنين كاملة... تنين فضل لوحده ألف سنة لحد ما لقى ابنه 🐉🥚 | القصة الكاملة",
-      "views": 49,
+      "views": 51,
       "published": "2026-12-16T08:03:28+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/eJRL4FUv3Bo/mqdefault.jpg",
@@ -139,8 +148,8 @@
     {
       "id": "2ZH2KFCMyx0",
       "title": "محمد سيد الكونين والثقلين ﷺ | أبيات من البردة تريّح القلب 🕌",
-      "views": 45,
-      "published": "2026-12-05T20:42:29+00:00",
+      "views": 46,
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2ZH2KFCMyx0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2ZH2KFCMyx0"
@@ -548,7 +557,7 @@
     "about": true,
     "rss": 15,
     "shorts": 48,
-    "videos": 1
+    "videos": 2
   },
-  "updatedAt": "2026-12-17T18:56:17.208Z"
+  "updatedAt": "2026-12-17T21:48:47.304Z"
 }
