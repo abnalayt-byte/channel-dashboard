@@ -6,7 +6,7 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7456,
+    "totalViews": 7457,
     "videoCount": 62
   },
   "videos": [
@@ -148,7 +148,7 @@
     {
       "id": "2ZH2KFCMyx0",
       "title": "محمد سيد الكونين والثقلين ﷺ | أبيات من البردة تريّح القلب 🕌",
-      "views": 57,
+      "views": 58,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2ZH2KFCMyx0/mqdefault.jpg",
@@ -587,6 +587,12 @@
       "subs": 20,
       "views": 7456,
       "videos": 62
+    },
+    {
+      "t": "2026-12-21T18:59:03.200Z",
+      "subs": 20,
+      "views": 7457,
+      "videos": 62
     }
   ],
   "sources": {
@@ -595,5 +601,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-21T13:15:44.772Z"
+  "updatedAt": "2026-12-21T18:59:03.200Z"
 }
