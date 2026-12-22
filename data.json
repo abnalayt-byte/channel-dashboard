@@ -7,9 +7,18 @@
   "stats": {
     "subscribers": 20,
     "totalViews": 7457,
-    "videoCount": 62
+    "videoCount": 63
   },
   "videos": [
+    {
+      "id": "Nk5gHbDUmhc",
+      "title": "«حُبُّكَ قَدْ أَرَّقَنِي» | من أجمل ما قال ذو النون المصري في حب الله 🤍",
+      "views": 2,
+      "published": "2026-12-21T23:02:50+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/Nk5gHbDUmhc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Nk5gHbDUmhc"
+    },
     {
       "id": "grH22RwSr5w",
       "title": "ميّة على النار علشان تسكّت ولادها الجعانين... واللي سمعها كان عمر بن الخطاب | قدر على النار",
@@ -140,7 +149,7 @@
       "id": "UEUdU2ItkOY",
       "title": "استدعى أقوى تنين في الدنيا... ومعرفش مين اللي صحّاه 🐉 | الساحر والتنين - الجزء 1",
       "views": 18,
-      "published": "2026-12-06T08:53:20+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/UEUdU2ItkOY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UEUdU2ItkOY"
@@ -450,15 +459,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/qFUioc0I3Vg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qFUioc0I3Vg"
-    },
-    {
-      "id": "xZvL9HjGndA",
-      "title": "اللي في المراية مش انعكاسك 😳 | الباب اللي ماكانش موجود - الجزء 4",
-      "views": 2,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/xZvL9HjGndA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xZvL9HjGndA"
     }
   ],
   "history": [
@@ -601,5 +601,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-21T21:51:20.682Z"
+  "updatedAt": "2026-12-22T01:14:36.224Z"
 }
