@@ -6,7 +6,7 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7469,
+    "totalViews": 7472,
     "videoCount": 63
   },
   "videos": [
@@ -58,7 +58,7 @@
     {
       "id": "aeQZCmKXKjc",
       "title": "الصدق أقوى من أي سحر ✨ | تعويذة الصدق - الجزء 5 والأخير",
-      "views": 41,
+      "views": 43,
       "published": "2026-12-13T08:03:31+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/aeQZCmKXKjc/mqdefault.jpg",
@@ -157,7 +157,7 @@
     {
       "id": "2ZH2KFCMyx0",
       "title": "محمد سيد الكونين والثقلين ﷺ | أبيات من البردة تريّح القلب 🕌",
-      "views": 60,
+      "views": 61,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2ZH2KFCMyx0/mqdefault.jpg",
@@ -611,6 +611,12 @@
       "subs": 20,
       "views": 7469,
       "videos": 63
+    },
+    {
+      "t": "2026-12-23T15:57:50.151Z",
+      "subs": 20,
+      "views": 7472,
+      "videos": 63
     }
   ],
   "sources": {
@@ -619,5 +625,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-23T13:11:59.198Z"
+  "updatedAt": "2026-12-23T15:57:50.151Z"
 }
