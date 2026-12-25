@@ -6,10 +6,19 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7483,
-    "videoCount": 63
+    "totalViews": 7485,
+    "videoCount": 64
   },
   "videos": [
+    {
+      "id": "yYO_0oA9F8U",
+      "title": "الحوت اللي محدش شافه",
+      "views": 0,
+      "published": "2026-12-25T18:21:25+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yYO_0oA9F8U"
+    },
     {
       "id": "Nk5gHbDUmhc",
       "title": "«حُبُّكَ قَدْ أَرَّقَنِي» | من أجمل ما قال ذو النون المصري في حب الله 🤍",
@@ -31,7 +40,7 @@
     {
       "id": "eJRL4FUv3Bo",
       "title": "قصة الساحر والتنين كاملة... تنين فضل لوحده ألف سنة لحد ما لقى ابنه 🐉🥚 | القصة الكاملة",
-      "views": 55,
+      "views": 57,
       "published": "2026-12-16T08:03:28+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/eJRL4FUv3Bo/mqdefault.jpg",
@@ -58,7 +67,7 @@
     {
       "id": "aeQZCmKXKjc",
       "title": "الصدق أقوى من أي سحر ✨ | تعويذة الصدق - الجزء 5 والأخير",
-      "views": 44,
+      "views": 43,
       "published": "2026-12-13T08:03:31+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/aeQZCmKXKjc/mqdefault.jpg",
@@ -140,7 +149,7 @@
       "id": "l7SubaMzT5o",
       "title": "٣ ليالي في غار ثور... والدنيا كلها بتدور عليهم 🕋 | قصة الهجرة",
       "views": 193,
-      "published": "2026-12-06T19:29:14+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/l7SubaMzT5o/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=l7SubaMzT5o"
@@ -450,15 +459,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/-KyQL9XBziE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-KyQL9XBziE"
-    },
-    {
-      "id": "qFUioc0I3Vg",
-      "title": "النهاية اللي محدش توقعها 🚪😱 | الباب اللي ماكانش موجود - الجزء 5",
-      "views": 3,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/qFUioc0I3Vg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qFUioc0I3Vg"
     }
   ],
   "history": [
@@ -635,6 +635,12 @@
       "subs": 20,
       "views": 7483,
       "videos": 63
+    },
+    {
+      "t": "2026-12-25T18:56:58.871Z",
+      "subs": 20,
+      "views": 7485,
+      "videos": 64
     }
   ],
   "sources": {
@@ -643,5 +649,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-25T13:01:41.578Z"
+  "updatedAt": "2026-12-25T18:56:58.871Z"
 }
