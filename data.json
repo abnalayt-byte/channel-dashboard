@@ -7,13 +7,22 @@
   "stats": {
     "subscribers": 20,
     "totalViews": 7485,
-    "videoCount": 64
+    "videoCount": 65
   },
   "videos": [
     {
+      "id": "yDpiZY5q2uc",
+      "title": "كل ليلة بيسمع صوت من القاع... مركب أبوه غرق من عشر سنين 🐋 | الحوت اللي محدش شافه - الجزء الأول",
+      "views": 39,
+      "published": "2026-12-25T19:16:51+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/yDpiZY5q2uc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yDpiZY5q2uc"
+    },
+    {
       "id": "yYO_0oA9F8U",
       "title": "الحوت اللي محدش شافه",
-      "views": 0,
+      "views": 36,
       "published": "2026-12-25T18:21:25+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
@@ -140,7 +149,7 @@
       "id": "9XiKTUMcwcM",
       "title": "أبويا كان أطيب إنسان في القرية... وأنا هروح للساحر بنفسي 😢 | تعويذة الصدق - الجزء 2",
       "views": 30,
-      "published": "2026-12-07T07:19:18+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/9XiKTUMcwcM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9XiKTUMcwcM"
@@ -450,15 +459,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/UFcjd2kRGjI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UFcjd2kRGjI"
-    },
-    {
-      "id": "-KyQL9XBziE",
-      "title": "اللي بيخبط الساعة ٣ الفجر مش بشر 😳 | الجار الجديد - الجزء 1",
-      "views": 130,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/-KyQL9XBziE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-KyQL9XBziE"
     }
   ],
   "history": [
@@ -649,5 +649,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-25T18:56:58.871Z"
+  "updatedAt": "2026-12-25T21:46:21.067Z"
 }
