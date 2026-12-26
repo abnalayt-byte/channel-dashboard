@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7588,
+    "totalViews": 7661,
     "videoCount": 65
   },
   "videos": [
     {
       "id": "yDpiZY5q2uc",
       "title": "كل ليلة بيسمع صوت من القاع... مركب أبوه غرق من عشر سنين 🐋 | الحوت اللي محدش شافه - الجزء الأول",
-      "views": 128,
+      "views": 135,
       "published": "2026-12-25T19:16:51+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yDpiZY5q2uc/mqdefault.jpg",
@@ -22,7 +22,7 @@
     {
       "id": "yYO_0oA9F8U",
       "title": "الحوت اللي محدش شافه",
-      "views": 112,
+      "views": 130,
       "published": "2026-12-25T18:21:25+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
@@ -58,7 +58,7 @@
     {
       "id": "X2w-X3Y-2BU",
       "title": "قصة تعويذة الصدق كاملة... بنت صغيرة هزمت ساحر بالصدق ✨ | تعويذة الصدق - القصة كاملة",
-      "views": 1,
+      "views": 2,
       "published": "2026-12-15T08:02:05+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/X2w-X3Y-2BU/mqdefault.jpg",
@@ -94,7 +94,7 @@
     {
       "id": "XS1Q-rLbi0o",
       "title": "تعليم الحروف الإنجليزية للأطفال | A B C D E بالعربي",
-      "views": 3,
+      "views": 4,
       "published": "2026-12-11T21:02:07+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/XS1Q-rLbi0o/mqdefault.jpg",
@@ -193,7 +193,7 @@
     {
       "id": "n0Q7BMuCR0M",
       "title": "«يا رب قلبي ليك» 🤍 أغنية عن الحب الإلهي بالعامية المصرية",
-      "views": 35,
+      "views": 36,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/n0Q7BMuCR0M/mqdefault.jpg",
@@ -647,6 +647,12 @@
       "subs": 20,
       "views": 7588,
       "videos": 65
+    },
+    {
+      "t": "2026-12-26T18:54:02.314Z",
+      "subs": 20,
+      "views": 7661,
+      "videos": 65
     }
   ],
   "sources": {
@@ -655,5 +661,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-26T15:43:38.473Z"
+  "updatedAt": "2026-12-26T18:54:02.314Z"
 }
