@@ -6,14 +6,14 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7816,
+    "totalViews": 7834,
     "videoCount": 65
   },
   "videos": [
     {
       "id": "yDpiZY5q2uc",
       "title": "كل ليلة بيسمع صوت من القاع... مركب أبوه غرق من عشر سنين 🐋 | الحوت اللي محدش شافه - الجزء الأول",
-      "views": 165,
+      "views": 173,
       "published": "2026-12-25T19:16:51+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yDpiZY5q2uc/mqdefault.jpg",
@@ -22,7 +22,7 @@
     {
       "id": "yYO_0oA9F8U",
       "title": "الحوت اللي محدش شافه",
-      "views": 164,
+      "views": 168,
       "published": "2026-12-25T18:21:25+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
@@ -659,6 +659,12 @@
       "subs": 20,
       "views": 7816,
       "videos": 65
+    },
+    {
+      "t": "2026-12-27T15:44:15.816Z",
+      "subs": 20,
+      "views": 7834,
+      "videos": 65
     }
   ],
   "sources": {
@@ -667,5 +673,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-27T12:59:49.345Z"
+  "updatedAt": "2026-12-27T15:44:15.816Z"
 }
