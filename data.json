@@ -7,13 +7,22 @@
   "stats": {
     "subscribers": 20,
     "totalViews": 7834,
-    "videoCount": 65
+    "videoCount": 66
   },
   "videos": [
     {
+      "id": "2nMN_Wzfy28",
+      "title": "كل ما نزلت أكتر، النور كبر... وحاجة كبيرة مستنياني 🐋 | الحوت اللي محدش شافه - الجزء الثاني",
+      "views": 8,
+      "published": "2026-12-27T20:36:42+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/2nMN_Wzfy28/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2nMN_Wzfy28"
+    },
+    {
       "id": "yDpiZY5q2uc",
       "title": "كل ليلة بيسمع صوت من القاع... مركب أبوه غرق من عشر سنين 🐋 | الحوت اللي محدش شافه - الجزء الأول",
-      "views": 192,
+      "views": 195,
       "published": "2026-12-25T19:16:51+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yDpiZY5q2uc/mqdefault.jpg",
@@ -22,7 +31,7 @@
     {
       "id": "yYO_0oA9F8U",
       "title": "الحوت اللي محدش شافه",
-      "views": 171,
+      "views": 173,
       "published": "2026-12-25T18:21:25+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
@@ -140,7 +149,7 @@
       "id": "X3IT-lluLbg",
       "title": "سحرك ده زي نسمة هوا... التنين رفض يطيع الساحر 😨 | الساحر والتنين - الجزء 2",
       "views": 15,
-      "published": "2026-12-08T07:19:23+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/X3IT-lluLbg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=X3IT-lluLbg"
@@ -450,15 +459,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/d7i2fr2Rt-I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=d7i2fr2Rt-I"
-    },
-    {
-      "id": "UFcjd2kRGjI",
-      "title": "الضوء اللي تحت الباب ماكانش المفروض يكون موجود 😱 | الجار الجديد - الجزء 2",
-      "views": 237,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/UFcjd2kRGjI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UFcjd2kRGjI"
     }
   ],
   "history": [
@@ -673,5 +673,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-27T18:54:12.909Z"
+  "updatedAt": "2026-12-27T21:43:13.648Z"
 }
