@@ -6,7 +6,7 @@
   },
   "stats": {
     "subscribers": 20,
-    "totalViews": 7661,
+    "totalViews": 7816,
     "videoCount": 65
   },
   "videos": [
@@ -22,7 +22,7 @@
     {
       "id": "yYO_0oA9F8U",
       "title": "الحوت اللي محدش شافه",
-      "views": 153,
+      "views": 159,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/yYO_0oA9F8U/mqdefault.jpg",
@@ -653,6 +653,12 @@
       "subs": 20,
       "views": 7661,
       "videos": 65
+    },
+    {
+      "t": "2026-12-27T07:07:49.660Z",
+      "subs": 20,
+      "views": 7816,
+      "videos": 65
     }
   ],
   "sources": {
@@ -661,5 +667,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-27T03:59:20.574Z"
+  "updatedAt": "2026-12-27T07:07:49.660Z"
 }
