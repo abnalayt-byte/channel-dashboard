@@ -5,15 +5,15 @@
     "avatar": "https://yt3.googleusercontent.com/xF9pXtR1vTo2f4Me-8HaDMwamx20iSEWJjJvwr-7hFlgKkjHuSXQIEuHp60LxnwCaYhL3o2ITA=s900-c-k-c0x00ffffff-no-rj"
   },
   "stats": {
-    "subscribers": 22,
-    "totalViews": 7885,
+    "subscribers": 23,
+    "totalViews": 8101,
     "videoCount": 66
   },
   "videos": [
     {
       "id": "2nMN_Wzfy28",
       "title": "كل ما نزلت أكتر، النور كبر... وحاجة كبيرة مستنياني 🐋 | الحوت اللي محدش شافه - الجزء الثاني",
-      "views": 220,
+      "views": 304,
       "published": "2026-12-27T20:36:42+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2nMN_Wzfy28/mqdefault.jpg",
@@ -677,6 +677,12 @@
       "subs": 22,
       "views": 7885,
       "videos": 66
+    },
+    {
+      "t": "2026-12-28T15:58:08.488Z",
+      "subs": 23,
+      "views": 8101,
+      "videos": 66
     }
   ],
   "sources": {
@@ -685,5 +691,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-28T13:15:30.708Z"
+  "updatedAt": "2026-12-28T15:58:08.488Z"
 }
