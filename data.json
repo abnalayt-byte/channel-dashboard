@@ -7,13 +7,22 @@
   "stats": {
     "subscribers": 23,
     "totalViews": 8101,
-    "videoCount": 66
+    "videoCount": 67
   },
   "videos": [
     {
+      "id": "q_GublM_vXg",
+      "title": "وفجأة النور اتحرك... وشوفت مين كان مستنيني 🐋 | الحوت اللي محدش شافه - الجزء الثالث",
+      "views": 38,
+      "published": "2026-12-28T20:18:46+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/q_GublM_vXg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q_GublM_vXg"
+    },
+    {
       "id": "2nMN_Wzfy28",
       "title": "كل ما نزلت أكتر، النور كبر... وحاجة كبيرة مستنياني 🐋 | الحوت اللي محدش شافه - الجزء الثاني",
-      "views": 368,
+      "views": 390,
       "published": "2026-12-27T20:36:42+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2nMN_Wzfy28/mqdefault.jpg",
@@ -140,7 +149,7 @@
       "id": "reCdTBBMiLs",
       "title": "بنت صغيرة جاية تتحداني؟... واجهت الساحر عند برجه 🔥 | تعويذة الصدق - الجزء 3",
       "views": 12,
-      "published": "2026-12-09T07:18:53+00:00",
+      "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/reCdTBBMiLs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=reCdTBBMiLs"
@@ -450,15 +459,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/1rdVGjBLCsc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1rdVGjBLCsc"
-    },
-    {
-      "id": "d7i2fr2Rt-I",
-      "title": "الخبط مش جاي من الشقة التانية... 😨🚪 | الجار الجديد - الجزء 3 (النهاية)",
-      "views": 884,
-      "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/d7i2fr2Rt-I/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=d7i2fr2Rt-I"
     }
   ],
   "history": [
@@ -691,5 +691,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-28T19:01:24.618Z"
+  "updatedAt": "2026-12-28T21:50:26.155Z"
 }
