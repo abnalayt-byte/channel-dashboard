@@ -7,13 +7,22 @@
   "stats": {
     "subscribers": 27,
     "totalViews": 8749,
-    "videoCount": 68
+    "videoCount": 69
   },
   "videos": [
     {
+      "id": "NcBqqGZHJsE",
+      "title": "كل ليلة صوت من القاع... وفي الآخر لاقى أبوه مستنيه جوه النور 🐋 | الحوت اللي محدش شافه - القصة كاملة",
+      "views": 24,
+      "published": "2026-12-29T20:29:01+00:00",
+      "kind": "short",
+      "thumb": "https://i.ytimg.com/vi/NcBqqGZHJsE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NcBqqGZHJsE"
+    },
+    {
       "id": "K7KI90sDnRQ",
       "title": "مراية أوضتي بقت بتفتكرني... والانعكاس بيبتسم قبلي 🪞 | حكاية من آخر الليل",
-      "views": 51,
+      "views": 56,
       "published": "2026-12-29T03:30:48+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/K7KI90sDnRQ/mqdefault.jpg",
@@ -22,7 +31,7 @@
     {
       "id": "q_GublM_vXg",
       "title": "وفجأة النور اتحرك... وشوفت مين كان مستنيني 🐋 | الحوت اللي محدش شافه - الجزء الثالث",
-      "views": 636,
+      "views": 717,
       "published": "2026-12-28T20:18:46+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/q_GublM_vXg/mqdefault.jpg",
@@ -31,7 +40,7 @@
     {
       "id": "2nMN_Wzfy28",
       "title": "كل ما نزلت أكتر، النور كبر... وحاجة كبيرة مستنياني 🐋 | الحوت اللي محدش شافه - الجزء الثاني",
-      "views": 458,
+      "views": 465,
       "published": "2026-12-27T20:36:42+00:00",
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/2nMN_Wzfy28/mqdefault.jpg",
@@ -135,15 +144,6 @@
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/TfS2GNLWxJE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=TfS2GNLWxJE"
-    },
-    {
-      "id": "knF5S5Tr4yE",
-      "title": "أرخص شقة في وسط البلد... والزرار اللي في الأسانسير بيودّي لدور مش موجود 🚪 | الطابق اللي مش موجود",
-      "views": 26,
-      "published": "2026-12-10T13:07:25+00:00",
-      "kind": "video",
-      "thumb": "https://i.ytimg.com/vi/knF5S5Tr4yE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=knF5S5Tr4yE"
     },
     {
       "id": "6a2UET8ToMs",
@@ -452,13 +452,13 @@
       "url": "https://www.youtube.com/watch?v=QTuZKeQ_Xsw"
     },
     {
-      "id": "nLilioW3W_U",
-      "title": "خطاب من ٥٠ سنة... كاتبه لنفسه ✉️😨 | الصندوق الأخير - الجزء 2",
-      "views": 1,
+      "id": "knF5S5Tr4yE",
+      "title": "أرخص شقة في وسط البلد... والزرار اللي في الأسانسير بيودّي لدور مش موجود 🚪 | الطابق اللي مش موجود",
+      "views": 26,
       "published": null,
-      "kind": "short",
-      "thumb": "https://i.ytimg.com/vi/nLilioW3W_U/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nLilioW3W_U"
+      "kind": "video",
+      "thumb": "https://i.ytimg.com/vi/knF5S5Tr4yE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=knF5S5Tr4yE"
     }
   ],
   "history": [
@@ -721,5 +721,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-29T19:04:56.110Z"
+  "updatedAt": "2026-12-29T21:51:39.706Z"
 }
