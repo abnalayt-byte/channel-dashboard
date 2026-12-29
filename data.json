@@ -5,7 +5,7 @@
     "avatar": "https://yt3.googleusercontent.com/xF9pXtR1vTo2f4Me-8HaDMwamx20iSEWJjJvwr-7hFlgKkjHuSXQIEuHp60LxnwCaYhL3o2ITA=s900-c-k-c0x00ffffff-no-rj"
   },
   "stats": {
-    "subscribers": 23,
+    "subscribers": 24,
     "totalViews": 8296,
     "videoCount": 68
   },
@@ -13,7 +13,7 @@
     {
       "id": "K7KI90sDnRQ",
       "title": "مراية أوضتي بقت بتفتكرني... والانعكاس بيبتسم قبلي 🪞 | حكاية من آخر الليل",
-      "views": 2,
+      "views": 21,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/K7KI90sDnRQ/mqdefault.jpg",
@@ -22,7 +22,7 @@
     {
       "id": "q_GublM_vXg",
       "title": "وفجأة النور اتحرك... وشوفت مين كان مستنيني 🐋 | الحوت اللي محدش شافه - الجزء الثالث",
-      "views": 346,
+      "views": 359,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/q_GublM_vXg/mqdefault.jpg",
@@ -103,7 +103,7 @@
     {
       "id": "FvtfhulNfm0",
       "title": "السر اللي ماحدش يعرفه 🥚🐉 | الساحر والتنين - الجزء 4",
-      "views": 40,
+      "views": 41,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/FvtfhulNfm0/mqdefault.jpg",
@@ -112,7 +112,7 @@
     {
       "id": "XS1Q-rLbi0o",
       "title": "تعليم الحروف الإنجليزية للأطفال | A B C D E بالعربي",
-      "views": 4,
+      "views": 5,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/XS1Q-rLbi0o/mqdefault.jpg",
@@ -130,7 +130,7 @@
     {
       "id": "6a2UET8ToMs",
       "title": "أنا آخر واحد من نوعي 🐉😢 | الساحر والتنين - الجزء 3",
-      "views": 38,
+      "views": 39,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/6a2UET8ToMs/mqdefault.jpg",
@@ -139,7 +139,7 @@
     {
       "id": "reCdTBBMiLs",
       "title": "بنت صغيرة جاية تتحداني؟... واجهت الساحر عند برجه 🔥 | تعويذة الصدق - الجزء 3",
-      "views": 12,
+      "views": 13,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/reCdTBBMiLs/mqdefault.jpg",
@@ -148,7 +148,7 @@
     {
       "id": "X3IT-lluLbg",
       "title": "سحرك ده زي نسمة هوا... التنين رفض يطيع الساحر 😨 | الساحر والتنين - الجزء 2",
-      "views": 15,
+      "views": 16,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/X3IT-lluLbg/mqdefault.jpg",
@@ -157,7 +157,7 @@
     {
       "id": "9XiKTUMcwcM",
       "title": "أبويا كان أطيب إنسان في القرية... وأنا هروح للساحر بنفسي 😢 | تعويذة الصدق - الجزء 2",
-      "views": 30,
+      "views": 31,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/9XiKTUMcwcM/mqdefault.jpg",
@@ -166,7 +166,7 @@
     {
       "id": "l7SubaMzT5o",
       "title": "٣ ليالي في غار ثور... والدنيا كلها بتدور عليهم 🕋 | قصة الهجرة",
-      "views": 193,
+      "views": 194,
       "published": null,
       "kind": "short",
       "thumb": "https://i.ytimg.com/vi/l7SubaMzT5o/mqdefault.jpg",
@@ -689,6 +689,12 @@
       "subs": 23,
       "views": 8296,
       "videos": 68
+    },
+    {
+      "t": "2026-12-29T07:31:43.956Z",
+      "subs": 24,
+      "views": 8296,
+      "videos": 68
     }
   ],
   "sources": {
@@ -697,5 +703,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2026-12-29T05:07:06.243Z"
+  "updatedAt": "2026-12-29T07:31:43.956Z"
 }
