@@ -5,8 +5,8 @@
     "avatar": "https://yt3.googleusercontent.com/xF9pXtR1vTo2f4Me-8HaDMwamx20iSEWJjJvwr-7hFlgKkjHuSXQIEuHp60LxnwCaYhL3o2ITA=s900-c-k-c0x00ffffff-no-rj"
   },
   "stats": {
-    "subscribers": 27,
-    "totalViews": 9438,
+    "subscribers": 28,
+    "totalViews": 9439,
     "videoCount": 69
   },
   "videos": [
@@ -749,6 +749,12 @@
       "subs": 27,
       "views": 9438,
       "videos": 69
+    },
+    {
+      "t": "2027-01-01T15:56:36.937Z",
+      "subs": 28,
+      "views": 9439,
+      "videos": 69
     }
   ],
   "sources": {
@@ -757,5 +763,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2027-01-01T13:05:35.817Z"
+  "updatedAt": "2027-01-01T15:56:36.937Z"
 }
