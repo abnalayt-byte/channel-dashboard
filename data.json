@@ -6,7 +6,7 @@
   },
   "stats": {
     "subscribers": 27,
-    "totalViews": 9439,
+    "totalViews": 9441,
     "videoCount": 69
   },
   "videos": [
@@ -761,6 +761,12 @@
       "subs": 27,
       "views": 9439,
       "videos": 69
+    },
+    {
+      "t": "2027-01-02T07:07:17.440Z",
+      "subs": 27,
+      "views": 9441,
+      "videos": 69
     }
   ],
   "sources": {
@@ -769,5 +775,5 @@
     "shorts": 48,
     "videos": 2
   },
-  "updatedAt": "2027-01-02T03:56:44.771Z"
+  "updatedAt": "2027-01-02T07:07:17.440Z"
 }
